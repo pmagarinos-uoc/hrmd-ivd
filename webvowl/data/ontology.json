@@ -1,0 +1,2415 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "en", "undefined" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://www.w3.org/2002/07/owl", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema", "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd" ],
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd"
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "0",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "12",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "15",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "19",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "20",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "21",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "22",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "23",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "24",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "25",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "26",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "8",
+    "type" : "owl:Class"
+  }, {
+    "id" : "30",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "9",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "35",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "36",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "37",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "38",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "34",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "42",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "43",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "45",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "56",
+    "type" : "owl:Class"
+  }, {
+    "id" : "58",
+    "type" : "owl:Class"
+  }, {
+    "id" : "54",
+    "type" : "owl:Class"
+  }, {
+    "id" : "5",
+    "type" : "owl:Class"
+  }, {
+    "id" : "61",
+    "type" : "owl:Class"
+  }, {
+    "id" : "63",
+    "type" : "owl:Class"
+  }, {
+    "id" : "47",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "40",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "17",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "49",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "32",
+    "type" : "owl:Class"
+  }, {
+    "id" : "68",
+    "type" : "owl:Class"
+  }, {
+    "id" : "79",
+    "type" : "owl:Class"
+  }, {
+    "id" : "3",
+    "type" : "owl:Class"
+  }, {
+    "id" : "70",
+    "type" : "owl:Class"
+  }, {
+    "id" : "66",
+    "type" : "owl:Class"
+  }, {
+    "id" : "93",
+    "type" : "owl:Class"
+  }, {
+    "id" : "52",
+    "type" : "owl:Class"
+  }, {
+    "id" : "14",
+    "type" : "owl:Class"
+  }, {
+    "id" : "2",
+    "type" : "owl:Class"
+  }, {
+    "id" : "65",
+    "type" : "owl:Class"
+  }, {
+    "id" : "98",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "83",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "76",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "6",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "101",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "102",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "85",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "11",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "90",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "104",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "28",
+    "type" : "owl:Class"
+  }, {
+    "id" : "73",
+    "type" : "owl:Class"
+  }, {
+    "id" : "81",
+    "type" : "owl:Class"
+  }, {
+    "id" : "55",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "0",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "12",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "15",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "19",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "20",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "21",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "22",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "23",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "24",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "25",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "26",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Incident",
+      "en" : "Incident"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#INC-001",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "annotations" : {
+        "correctiveActionTaken" : [ {
+          "identifier" : "correctiveActionTaken",
+          "language" : "undefined",
+          "value" : "true",
+          "type" : "label"
+        } ],
+        "hasPatientSex" : [ {
+          "identifier" : "hasPatientSex",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Male",
+          "type" : "iri"
+        } ],
+        "reportedBy" : [ {
+          "identifier" : "reportedBy",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MAN-001",
+          "type" : "iri"
+        } ],
+        "reportedInCountry" : [ {
+          "identifier" : "reportedInCountry",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Germany",
+          "type" : "iri"
+        } ],
+        "reportDate" : [ {
+          "identifier" : "reportDate",
+          "language" : "undefined",
+          "value" : "2024-01-15",
+          "type" : "label"
+        } ],
+        "detectionDate" : [ {
+          "identifier" : "detectionDate",
+          "language" : "undefined",
+          "value" : "2024-01-10",
+          "type" : "label"
+        } ],
+        "affectsDevice" : [ {
+          "identifier" : "affectsDevice",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DEV-001",
+          "type" : "iri"
+        } ],
+        "isAssociatedWithRisk" : [ {
+          "identifier" : "isAssociatedWithRisk",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RSK-003",
+          "type" : "iri"
+        } ],
+        "patientAge" : [ {
+          "identifier" : "patientAge",
+          "language" : "undefined",
+          "value" : "58",
+          "type" : "label"
+        } ],
+        "eudamedIncidentRef" : [ {
+          "identifier" : "eudamedIncidentRef",
+          "language" : "undefined",
+          "value" : "EU-INC-2024-000001",
+          "type" : "label"
+        } ],
+        "incidentId" : [ {
+          "identifier" : "incidentId",
+          "language" : "undefined",
+          "value" : "INC-001",
+          "type" : "label"
+        } ],
+        "incidentDescription" : [ {
+          "identifier" : "incidentDescription",
+          "language" : "undefined",
+          "value" : "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography.",
+          "type" : "label"
+        } ],
+        "hasIncidentType" : [ {
+          "identifier" : "hasIncidentType",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SeriousIncident",
+          "type" : "iri"
+        } ],
+        "outcome" : [ {
+          "identifier" : "outcome",
+          "language" : "undefined",
+          "value" : "Serious patient injury - embolic stroke",
+          "type" : "label"
+        } ],
+        "eventDate" : [ {
+          "identifier" : "eventDate",
+          "language" : "undefined",
+          "value" : "2024-01-08",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Incident instance linked to DEV-001 and RSK-003."
+      },
+      "labels" : {
+        "IRI-based" : "INC-001",
+        "en" : "Incident INC-001"
+      }
+    } ],
+    "comment" : {
+      "en" : "A reported incident associated with a device."
+    },
+    "id" : "8"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "30",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "9",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "35",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "36",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "37",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "38",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "34",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "42",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "43",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "45",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#CompetentAuthority",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CompetentAuthority",
+      "en" : "Competent Authority"
+    },
+    "comment" : {
+      "en" : "A regulatory authority supervising manufacturers."
+    },
+    "id" : "56"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActionStatus",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActionStatus",
+      "en" : "Action Status"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Closed",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Status indicating that the corrective action has been closed."
+      },
+      "labels" : {
+        "IRI-based" : "Closed",
+        "en" : "Closed"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Open",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Status indicating that the corrective action is still open."
+      },
+      "labels" : {
+        "IRI-based" : "Open",
+        "en" : "Open"
+      }
+    } ],
+    "comment" : {
+      "en" : "A controlled status of a field safety corrective action."
+    },
+    "id" : "58"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Country",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Country",
+      "en" : "Country"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Ireland",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Country instance representing Ireland."
+      },
+      "labels" : {
+        "IRI-based" : "Ireland",
+        "en" : "Ireland"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Germany",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Country instance representing Germany."
+      },
+      "labels" : {
+        "IRI-based" : "Germany",
+        "en" : "Germany"
+      }
+    } ],
+    "comment" : {
+      "en" : "A country associated with manufacturers or incident reports."
+    },
+    "id" : "54"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "FieldSafetyCorrectiveAction",
+      "en" : "FieldSafetyCorrectiveAction"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FSCA-001",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "annotations" : {
+        "eudamedFscaRef" : [ {
+          "identifier" : "eudamedFscaRef",
+          "language" : "undefined",
+          "value" : "EU-FSCA-2024-000001",
+          "type" : "label"
+        } ],
+        "hasActionStatus" : [ {
+          "identifier" : "hasActionStatus",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Open",
+          "type" : "iri"
+        } ],
+        "hasActionType" : [ {
+          "identifier" : "hasActionType",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SafetyAlert",
+          "type" : "iri"
+        } ],
+        "devicesAffected" : [ {
+          "identifier" : "devicesAffected",
+          "language" : "undefined",
+          "value" : "850",
+          "type" : "label"
+        } ],
+        "fscaId" : [ {
+          "identifier" : "fscaId",
+          "language" : "undefined",
+          "value" : "FSCA-001",
+          "type" : "label"
+        } ],
+        "scope" : [ {
+          "identifier" : "scope",
+          "language" : "undefined",
+          "value" : "All HeartMate 3 LVAD units implanted since 2020",
+          "type" : "label"
+        } ],
+        "fscaDescription" : [ {
+          "identifier" : "fscaDescription",
+          "language" : "undefined",
+          "value" : "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3.",
+          "type" : "label"
+        } ],
+        "isLinkedToIncident" : [ {
+          "identifier" : "isLinkedToIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#INC-001",
+          "type" : "iri"
+        } ],
+        "actionDate" : [ {
+          "identifier" : "actionDate",
+          "language" : "undefined",
+          "value" : "2024-02-01",
+          "type" : "label"
+        } ],
+        "countriesAffected" : [ {
+          "identifier" : "countriesAffected",
+          "language" : "undefined",
+          "value" : "EU-wide",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Field safety corrective action instance linked to INC-001."
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-001",
+        "en" : "FSCA-001"
+      }
+    } ],
+    "comment" : {
+      "en" : "A field safety corrective action linked to a reported incident."
+    },
+    "id" : "5"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RiskType",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RiskType",
+      "en" : "Risk Type"
+    },
+    "comment" : {
+      "en" : "A controlled type describing a risk."
+    },
+    "id" : "61"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IncidentType",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "IncidentType",
+      "en" : "Incident Type"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SeriousIncident",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Incident type representing a serious incident."
+      },
+      "labels" : {
+        "IRI-based" : "SeriousIncident",
+        "en" : "Serious Incident"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#NearMissIncident",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Incident type representing a near-miss incident."
+      },
+      "labels" : {
+        "IRI-based" : "NearMissIncident",
+        "en" : "Near Miss Incident"
+      }
+    } ],
+    "comment" : {
+      "en" : "A controlled type of incident."
+    },
+    "id" : "63"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "47",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "40",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "17",
+    "label" : {
+      "undefined" : "Thing"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "49",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Manufacturer",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Manufacturer",
+      "en" : "Manufacturer"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MAN-001",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "annotations" : {
+        "eudamedSrn" : [ {
+          "identifier" : "eudamedSrn",
+          "language" : "undefined",
+          "value" : "SRN-IE-MED-0001",
+          "type" : "label"
+        } ],
+        "authorizationNumber" : [ {
+          "identifier" : "authorizationNumber",
+          "language" : "undefined",
+          "value" : "IE/2017/001234",
+          "type" : "label"
+        } ],
+        "contactEmail" : [ {
+          "identifier" : "contactEmail",
+          "language" : "undefined",
+          "value" : "regulatory@medtronic.com",
+          "type" : "label"
+        } ],
+        "manufacturerName" : [ {
+          "identifier" : "manufacturerName",
+          "language" : "undefined",
+          "value" : "Medtronic plc",
+          "type" : "label"
+        } ],
+        "hasCompetentAuthority" : [ {
+          "identifier" : "hasCompetentAuthority",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#HPRA",
+          "type" : "iri"
+        } ],
+        "hasCountry" : [ {
+          "identifier" : "hasCountry",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Ireland",
+          "type" : "iri"
+        } ],
+        "manufacturerId" : [ {
+          "identifier" : "manufacturerId",
+          "language" : "undefined",
+          "value" : "MAN-001",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Manufacturer instance taken from the CSV dataset."
+      },
+      "labels" : {
+        "IRI-based" : "MAN-001",
+        "en" : "Medtronic plc"
+      }
+    } ],
+    "comment" : {
+      "en" : "An organisation responsible for placing a device on the market."
+    },
+    "id" : "32"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MDRiskClass",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MDRiskClass",
+      "en" : "MDR Risk Class"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassIIb",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "MDR risk class IIb."
+      },
+      "labels" : {
+        "IRI-based" : "ClassIIb",
+        "en" : "Class IIb"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassIIa",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "MDR risk class IIa."
+      },
+      "labels" : {
+        "IRI-based" : "ClassIIa",
+        "en" : "Class IIa"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassIII",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "MDR risk class III."
+      },
+      "labels" : {
+        "IRI-based" : "ClassIII",
+        "en" : "Class III"
+      }
+    } ],
+    "comment" : {
+      "en" : "A risk class defined under the MDR framework."
+    },
+    "id" : "68",
+    "superClasses" : [ "66" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RegulatoryFramework",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RegulatoryFramework",
+      "en" : "Regulatory Framework"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MDR",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Medical Device Regulation framework."
+      },
+      "labels" : {
+        "IRI-based" : "MDR",
+        "en" : "MDR"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IVDR",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "In Vitro Diagnostic Regulation framework."
+      },
+      "labels" : {
+        "IRI-based" : "IVDR",
+        "en" : "IVDR"
+      }
+    } ],
+    "comment" : {
+      "en" : "A regulatory framework applicable to a device."
+    },
+    "id" : "79"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SeverityLevel",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SeverityLevel",
+      "en" : "Severity Level"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Moderate",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Moderate severity level."
+      },
+      "labels" : {
+        "IRI-based" : "Moderate",
+        "en" : "Moderate"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Critical",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Critical severity level."
+      },
+      "labels" : {
+        "IRI-based" : "Critical",
+        "en" : "Critical"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Serious",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Serious severity level."
+      },
+      "labels" : {
+        "IRI-based" : "Serious",
+        "en" : "Serious"
+      }
+    } ],
+    "comment" : {
+      "en" : "A controlled severity level used to classify a risk."
+    },
+    "id" : "3"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#HighRiskMedicalDevice",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "HighRiskMedicalDevice",
+      "en" : "High-Risk Medical Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DEV-001",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "annotations" : {
+        "isIvd" : [ {
+          "identifier" : "isIvd",
+          "language" : "undefined",
+          "value" : "false",
+          "type" : "label"
+        } ],
+        "udiDi" : [ {
+          "identifier" : "udiDi",
+          "language" : "undefined",
+          "value" : "(01)00380740009095",
+          "type" : "label"
+        } ],
+        "hasDeviceType" : [ {
+          "identifier" : "hasDeviceType",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ImplantableActiveDeviceType",
+          "type" : "iri"
+        } ],
+        "hasRegulatoryFramework" : [ {
+          "identifier" : "hasRegulatoryFramework",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MDR",
+          "type" : "iri"
+        } ],
+        "hasRiskClass" : [ {
+          "identifier" : "hasRiskClass",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassIII",
+          "type" : "iri"
+        } ],
+        "isReusable" : [ {
+          "identifier" : "isReusable",
+          "language" : "undefined",
+          "value" : "false",
+          "type" : "label"
+        } ],
+        "hasManufacturer" : [ {
+          "identifier" : "hasManufacturer",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MAN-001",
+          "type" : "iri"
+        } ],
+        "isActive" : [ {
+          "identifier" : "isActive",
+          "language" : "undefined",
+          "value" : "true",
+          "type" : "label"
+        } ],
+        "intendedPurpose" : [ {
+          "identifier" : "intendedPurpose",
+          "language" : "undefined",
+          "value" : "Ventricular assist device for end-stage heart failure",
+          "type" : "label"
+        } ],
+        "deviceName" : [ {
+          "identifier" : "deviceName",
+          "language" : "undefined",
+          "value" : "HeartMate 3 LVAD",
+          "type" : "label"
+        } ],
+        "deviceId" : [ {
+          "identifier" : "deviceId",
+          "language" : "undefined",
+          "value" : "DEV-001",
+          "type" : "label"
+        } ],
+        "isImplantable" : [ {
+          "identifier" : "isImplantable",
+          "language" : "undefined",
+          "value" : "true",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Device instance taken from the CSV dataset."
+      },
+      "labels" : {
+        "IRI-based" : "DEV-001",
+        "en" : "HeartMate 3 LVAD"
+      }
+    } ],
+    "comment" : {
+      "en" : "A high-risk medical device regulated under MDR."
+    },
+    "id" : "70",
+    "superClasses" : [ "28" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RiskClass",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RiskClass",
+      "undefined" : "Risk Class"
+    },
+    "subClasses" : [ "68", "65" ],
+    "comment" : {
+      "undefined" : "A regulatory risk classification assigned to a device."
+    },
+    "id" : "66"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActionType",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActionType",
+      "en" : "Action Type"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#UserNotice",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Action type representing a user notice."
+      },
+      "labels" : {
+        "IRI-based" : "UserNotice",
+        "en" : "User Notice"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Recall",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Action type representing a recall."
+      },
+      "labels" : {
+        "IRI-based" : "Recall",
+        "en" : "Recall"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#InSituCorrection",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Action type representing an in-situ correction."
+      },
+      "labels" : {
+        "IRI-based" : "InSituCorrection",
+        "en" : "In Situ Correction"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SafetyAlert",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Action type representing a safety alert."
+      },
+      "labels" : {
+        "IRI-based" : "SafetyAlert",
+        "en" : "Safety Alert"
+      }
+    } ],
+    "comment" : {
+      "en" : "A controlled type of field safety corrective action."
+    },
+    "id" : "93"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ProbabilityLevel",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ProbabilityLevel",
+      "en" : "Probability Level"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Medium",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Medium probability level."
+      },
+      "labels" : {
+        "IRI-based" : "Medium",
+        "en" : "Medium"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#High",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "High probability level."
+      },
+      "labels" : {
+        "IRI-based" : "High",
+        "en" : "High"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Low",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Low probability level."
+      },
+      "labels" : {
+        "IRI-based" : "Low",
+        "en" : "Low"
+      }
+    } ],
+    "comment" : {
+      "en" : "A controlled probability level used to classify a risk."
+    },
+    "id" : "52"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#PatientSex",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "PatientSex",
+      "en" : "Patient Sex"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Female",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Female patient sex value."
+      },
+      "labels" : {
+        "IRI-based" : "Female",
+        "en" : "Female"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Male",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Male patient sex value."
+      },
+      "labels" : {
+        "IRI-based" : "Male",
+        "en" : "Male"
+      }
+    } ],
+    "comment" : {
+      "en" : "A controlled value representing the sex of the patient involved in an incident."
+    },
+    "id" : "14"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Risk",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Risk",
+      "en" : "Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RSK-003",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "annotations" : {
+        "hasSeverityLevel" : [ {
+          "identifier" : "hasSeverityLevel",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Critical",
+          "type" : "iri"
+        } ],
+        "riskName" : [ {
+          "identifier" : "riskName",
+          "language" : "undefined",
+          "value" : "Thrombosis - device-related",
+          "type" : "label"
+        } ],
+        "hasRiskType" : [ {
+          "identifier" : "hasRiskType",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#InjuryRisk",
+          "type" : "iri"
+        } ],
+        "riskDescription" : [ {
+          "identifier" : "riskDescription",
+          "language" : "undefined",
+          "value" : "Thrombus formation on device surface causing embolic events",
+          "type" : "label"
+        } ],
+        "hasProbabilityLevel" : [ {
+          "identifier" : "hasProbabilityLevel",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Low",
+          "type" : "iri"
+        } ],
+        "hasRiskCategory" : [ {
+          "identifier" : "hasRiskCategory",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#PatientHarm",
+          "type" : "iri"
+        } ],
+        "imdrfCode" : [ {
+          "identifier" : "imdrfCode",
+          "language" : "undefined",
+          "value" : "A0201",
+          "type" : "label"
+        } ],
+        "riskId" : [ {
+          "identifier" : "riskId",
+          "language" : "undefined",
+          "value" : "RSK-003",
+          "type" : "label"
+        } ],
+        "affectsDeviceType" : [ {
+          "identifier" : "affectsDeviceType",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ImplantableActiveDeviceType",
+          "type" : "iri"
+        } ]
+      },
+      "comment" : {
+        "en" : "Risk instance taken from the CSV dataset."
+      },
+      "labels" : {
+        "IRI-based" : "RSK-003",
+        "en" : "Thrombosis - device-related"
+      }
+    } ],
+    "comment" : {
+      "en" : "A risk identified for a medical device or diagnostic device."
+    },
+    "id" : "2"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IVDRiskClass",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "IVDRiskClass",
+      "en" : "IVDR Risk Class"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassA",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "IVDR risk class A."
+      },
+      "labels" : {
+        "IRI-based" : "ClassA",
+        "en" : "Class A"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassC",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "IVDR risk class C."
+      },
+      "labels" : {
+        "IRI-based" : "ClassC",
+        "en" : "Class C"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassB",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "IVDR risk class B."
+      },
+      "labels" : {
+        "IRI-based" : "ClassB",
+        "en" : "Class B"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassD",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "IVDR risk class D."
+      },
+      "labels" : {
+        "IRI-based" : "ClassD",
+        "en" : "Class D"
+      }
+    } ],
+    "comment" : {
+      "en" : "A risk class defined under the IVDR framework."
+    },
+    "id" : "65",
+    "superClasses" : [ "66" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "98",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "83",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "76",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "6",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "101",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "102",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "85",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "11",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "90",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "104",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Device",
+      "en" : "Device"
+    },
+    "subClasses" : [ "73", "70" ],
+    "comment" : {
+      "en" : "A device included in the catalogue."
+    },
+    "id" : "28"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#InVitroDiagnosticDevice",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InVitroDiagnosticDevice",
+      "en" : "In Vitro Diagnostic Device"
+    },
+    "comment" : {
+      "en" : "A diagnostic device regulated under IVDR."
+    },
+    "id" : "73",
+    "superClasses" : [ "28" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RiskCategory",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RiskCategory",
+      "en" : "Risk Category"
+    },
+    "comment" : {
+      "en" : "A controlled category describing the nature of a risk."
+    },
+    "id" : "81"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DeviceType",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DeviceType",
+      "en" : "Device Type"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActiveImplantType",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Device type representing active implant devices."
+      },
+      "labels" : {
+        "IRI-based" : "ActiveImplantType",
+        "en" : "Active Implant"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ImplantableActiveDeviceType",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Device type representing implantable active devices."
+      },
+      "labels" : {
+        "IRI-based" : "ImplantableActiveDeviceType",
+        "en" : "Implantable Active Device"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#InVitroDiagnosticDeviceType",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Device type representing in vitro diagnostic devices."
+      },
+      "labels" : {
+        "IRI-based" : "InVitroDiagnosticDeviceType",
+        "en" : "In Vitro Diagnostic Device Type"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActiveDeviceType",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Device type representing active devices."
+      },
+      "labels" : {
+        "IRI-based" : "ActiveDeviceType",
+        "en" : "Active Device"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SelfTestDeviceType",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Device type representing self-test devices."
+      },
+      "labels" : {
+        "IRI-based" : "SelfTestDeviceType",
+        "en" : "Self-Test Device"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SingleUseDeviceType",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Device type representing single-use devices."
+      },
+      "labels" : {
+        "IRI-based" : "SingleUseDeviceType",
+        "en" : "Single-Use Device"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ImplantableDeviceType",
+      "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+      "comment" : {
+        "en" : "Device type representing implantable devices."
+      },
+      "labels" : {
+        "IRI-based" : "ImplantableDeviceType",
+        "en" : "Implantable Device"
+      }
+    } ],
+    "comment" : {
+      "en" : "A category used to classify devices according to their type."
+    },
+    "id" : "55"
+  } ],
+  "property" : [ {
+    "id" : "1",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "4",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "7",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "10",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "13",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "16",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "27",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "29",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "31",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "33",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "39",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "41",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "44",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "46",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "48",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "50",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "51",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "53",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "18",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "57",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "59",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "60",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "62",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "64",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "67",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "69",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "71",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "72",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "74",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "75",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "77",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "78",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "80",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "82",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "84",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "86",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "87",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "88",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "89",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "91",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "92",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "94",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "95",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "96",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "97",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "99",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "100",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "103",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "105",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "106",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "107",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "108",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "109",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "110",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "111",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "112",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "113",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "114",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "115",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "116",
+    "type" : "owl:datatypeProperty"
+  } ],
+  "propertyAttribute" : [ {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasSeverityLevel",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "3",
+    "label" : {
+      "IRI-based" : "hasSeverityLevel",
+      "en" : "has severity level"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Relates a risk to its severity level."
+    },
+    "attributes" : [ "object" ],
+    "id" : "1"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#countriesAffected",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "countriesAffected",
+      "en" : "countries affected"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Geographical scope affected by the corrective action."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "4"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#incidentDescription",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "9",
+    "label" : {
+      "IRI-based" : "incidentDescription",
+      "en" : "incident description"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Description of the incident."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "7"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#devicesAffected",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "11",
+    "label" : {
+      "IRI-based" : "devicesAffected",
+      "en" : "devices affected"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Number or amount of devices affected by the corrective action."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "10"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasPatientSex",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "14",
+    "label" : {
+      "IRI-based" : "hasPatientSex",
+      "en" : "has patient sex"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Relates an incident to the patient sex involved."
+    },
+    "attributes" : [ "object" ],
+    "id" : "13"
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#topObjectProperty",
+    "baseIri" : "http://www.w3.org/2002/07/owl",
+    "range" : "17",
+    "label" : {
+      "IRI-based" : "topObjectProperty"
+    },
+    "domain" : "17",
+    "subproperty" : [ "18" ],
+    "attributes" : [ "external", "object" ],
+    "id" : "16"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#affectsCorrectedDevice",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "28",
+    "label" : {
+      "IRI-based" : "affectsCorrectedDevice",
+      "en" : "affects corrected device"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Relates a corrective action to the device affected by the linked incident."
+    },
+    "attributes" : [ "object" ],
+    "id" : "27"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#incidentId",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "30",
+    "label" : {
+      "IRI-based" : "incidentId",
+      "en" : "incident identifier"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Unique identifier of the incident."
+    },
+    "attributes" : [ "functional", "datatype" ],
+    "id" : "29"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasManufacturer",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "32",
+    "label" : {
+      "IRI-based" : "hasManufacturer",
+      "en" : "has manufacturer"
+    },
+    "domain" : "28",
+    "comment" : {
+      "en" : "Relates a device to its manufacturer."
+    },
+    "attributes" : [ "functional", "object" ],
+    "id" : "31"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#fscaId",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "34",
+    "label" : {
+      "IRI-based" : "fscaId",
+      "en" : "FSCA identifier"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Unique identifier of the field safety corrective action."
+    },
+    "attributes" : [ "functional", "datatype" ],
+    "id" : "33"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#riskName",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "40",
+    "label" : {
+      "IRI-based" : "riskName",
+      "en" : "risk name"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Human-readable name of the risk."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "39"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isLinkedToIncident",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "8",
+    "label" : {
+      "IRI-based" : "isLinkedToIncident",
+      "en" : "is linked to incident"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Relates a field safety corrective action to the incident that originated it."
+    },
+    "attributes" : [ "functional", "object" ],
+    "id" : "41"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#manufacturerId",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "20",
+    "label" : {
+      "IRI-based" : "manufacturerId",
+      "en" : "manufacturer identifier"
+    },
+    "domain" : "32",
+    "comment" : {
+      "en" : "Unique identifier of the manufacturer."
+    },
+    "attributes" : [ "functional", "datatype" ],
+    "id" : "44"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#scope",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "47",
+    "label" : {
+      "IRI-based" : "scope",
+      "en" : "scope"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Scope of the field safety corrective action."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "46"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#udiDi",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "49",
+    "label" : {
+      "IRI-based" : "udiDi",
+      "en" : "UDI-DI"
+    },
+    "domain" : "28",
+    "comment" : {
+      "en" : "Unique Device Identification - Device Identifier of the device."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "48"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isAssociatedWithRisk",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "2",
+    "label" : {
+      "IRI-based" : "isAssociatedWithRisk",
+      "en" : "is associated with risk"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Relates an incident to the associated risk."
+    },
+    "attributes" : [ "object" ],
+    "id" : "50"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasProbabilityLevel",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "52",
+    "label" : {
+      "IRI-based" : "hasProbabilityLevel",
+      "en" : "has probability level"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Relates a risk to its probability level."
+    },
+    "attributes" : [ "object" ],
+    "id" : "51"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasCountry",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "54",
+    "label" : {
+      "IRI-based" : "hasCountry",
+      "en" : "has country"
+    },
+    "domain" : "32",
+    "comment" : {
+      "en" : "Relates a manufacturer to its country."
+    },
+    "attributes" : [ "object" ],
+    "id" : "53"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasDeviceType",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "55",
+    "label" : {
+      "IRI-based" : "hasDeviceType",
+      "en" : "has device type"
+    },
+    "superproperty" : [ "16" ],
+    "domain" : "28",
+    "comment" : {
+      "en" : "Relates a device to its device type."
+    },
+    "attributes" : [ "object" ],
+    "id" : "18"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#riskId",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "0",
+    "label" : {
+      "IRI-based" : "riskId",
+      "en" : "risk identifier"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Unique identifier of the risk."
+    },
+    "attributes" : [ "functional", "datatype" ],
+    "id" : "57"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#eudamedFscaRef",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "42",
+    "label" : {
+      "IRI-based" : "eudamedFscaRef",
+      "en" : "EUDAMED FSCA reference"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Reference of the field safety corrective action in EUDAMED."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "59"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#fscaDescription",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "36",
+    "label" : {
+      "IRI-based" : "fscaDescription",
+      "en" : "FSCA description"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Description of the field safety corrective action."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "60"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasCompetentAuthority",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "56",
+    "label" : {
+      "IRI-based" : "hasCompetentAuthority",
+      "en" : "has competent authority"
+    },
+    "domain" : "32",
+    "comment" : {
+      "en" : "Relates a manufacturer to its competent authority."
+    },
+    "attributes" : [ "object" ],
+    "id" : "62"
+  }, {
+    "range" : "66",
+    "domain" : "65",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "64"
+  }, {
+    "range" : "66",
+    "domain" : "68",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "67"
+  }, {
+    "range" : "28",
+    "domain" : "70",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "69"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasRiskType",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "61",
+    "label" : {
+      "IRI-based" : "hasRiskType",
+      "en" : "has risk type"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Relates a risk to its type."
+    },
+    "attributes" : [ "object" ],
+    "id" : "71"
+  }, {
+    "range" : "28",
+    "domain" : "73",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "72"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#reportedBy",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "32",
+    "label" : {
+      "IRI-based" : "reportedBy",
+      "en" : "reported by"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Relates an incident to the manufacturer that reported it."
+    },
+    "attributes" : [ "object" ],
+    "id" : "74"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#correctiveActionTaken",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "76",
+    "label" : {
+      "IRI-based" : "correctiveActionTaken",
+      "en" : "corrective action taken"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Boolean value indicating whether a corrective action was taken."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "75"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#patientAge",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "21",
+    "label" : {
+      "IRI-based" : "patientAge",
+      "en" : "patient age"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Age of the patient involved in the incident."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "77"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#eventDate",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "37",
+    "label" : {
+      "IRI-based" : "eventDate",
+      "en" : "event date"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Date on which the incident event occurred."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "78"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasRiskCategory",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "81",
+    "label" : {
+      "IRI-based" : "hasRiskCategory",
+      "en" : "has risk category"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Relates a risk to its category."
+    },
+    "attributes" : [ "object" ],
+    "id" : "80"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#contactEmail",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "83",
+    "label" : {
+      "IRI-based" : "contactEmail",
+      "en" : "contact email"
+    },
+    "domain" : "32",
+    "comment" : {
+      "en" : "Contact email address of the manufacturer."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "82"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#deviceName",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "85",
+    "label" : {
+      "IRI-based" : "deviceName",
+      "en" : "device name"
+    },
+    "domain" : "28",
+    "comment" : {
+      "en" : "Human-readable name of the device."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "84"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isImplantable",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "23",
+    "label" : {
+      "IRI-based" : "isImplantable",
+      "en" : "is implantable"
+    },
+    "domain" : "28",
+    "comment" : {
+      "en" : "Boolean value indicating whether the device is implantable."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "86"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#reportedInCountry",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "54",
+    "label" : {
+      "IRI-based" : "reportedInCountry",
+      "en" : "reported in country"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Relates an incident to the country where it was reported."
+    },
+    "attributes" : [ "object" ],
+    "id" : "87"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#eudamedIncidentRef",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "45",
+    "label" : {
+      "IRI-based" : "eudamedIncidentRef",
+      "en" : "EUDAMED incident reference"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Reference of the incident in EUDAMED."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "88"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#actionDate",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "90",
+    "label" : {
+      "IRI-based" : "actionDate",
+      "en" : "action date"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Date on which the corrective action started."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "89"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#affectsDeviceType",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "55",
+    "label" : {
+      "IRI-based" : "affectsDeviceType",
+      "en" : "affects device type"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Relates a risk to the type of device it affects."
+    },
+    "attributes" : [ "object" ],
+    "id" : "91"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasIncidentType",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "63",
+    "label" : {
+      "IRI-based" : "hasIncidentType",
+      "en" : "has incident type"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Relates an incident to its incident type."
+    },
+    "attributes" : [ "object" ],
+    "id" : "92"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasRegulatoryFramework",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "79",
+    "label" : {
+      "IRI-based" : "hasRegulatoryFramework",
+      "en" : "has regulatory framework"
+    },
+    "domain" : "28",
+    "comment" : {
+      "en" : "Relates a device to its applicable regulatory framework."
+    },
+    "attributes" : [ "functional", "object" ],
+    "id" : "94"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#manufacturerName",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "19",
+    "label" : {
+      "IRI-based" : "manufacturerName",
+      "en" : "manufacturer name"
+    },
+    "domain" : "32",
+    "comment" : {
+      "en" : "Human-readable name of the manufacturer."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "95"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasRiskClass",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "66",
+    "label" : {
+      "IRI-based" : "hasRiskClass",
+      "en" : "has risk class"
+    },
+    "domain" : "28",
+    "comment" : {
+      "en" : "Relates a device to its regulatory risk class."
+    },
+    "attributes" : [ "object" ],
+    "id" : "96"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isIvd",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "26",
+    "label" : {
+      "IRI-based" : "isIvd",
+      "en" : "is IVD"
+    },
+    "domain" : "28",
+    "comment" : {
+      "en" : "Boolean value indicating whether the device is an in vitro diagnostic device."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "97"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasActionType",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "93",
+    "label" : {
+      "IRI-based" : "hasActionType",
+      "en" : "has action type"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Relates a field safety corrective action to its action type."
+    },
+    "attributes" : [ "object" ],
+    "id" : "99"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#outcome",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "22",
+    "label" : {
+      "IRI-based" : "outcome",
+      "en" : "outcome"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Outcome or consequence of the incident."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "100"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#eudamedSrn",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "43",
+    "label" : {
+      "IRI-based" : "eudamedSrn",
+      "en" : "EUDAMED SRN"
+    },
+    "domain" : "32",
+    "comment" : {
+      "en" : "Single Registration Number assigned in EUDAMED."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "103"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#riskDescription",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "12",
+    "label" : {
+      "IRI-based" : "riskDescription",
+      "en" : "risk description"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Description of the risk."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "105"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#detectionDate",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "101",
+    "label" : {
+      "IRI-based" : "detectionDate",
+      "en" : "detection date"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Date on which the incident was detected."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "106"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#reportDate",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "15",
+    "label" : {
+      "IRI-based" : "reportDate",
+      "en" : "report date"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Date on which the incident was reported."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "107"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#imdrfCode",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "38",
+    "label" : {
+      "IRI-based" : "imdrfCode",
+      "en" : "IMDRF code"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Code assigned to the risk according to IMDRF nomenclature."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "108"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#closureDate",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "98",
+    "label" : {
+      "IRI-based" : "closureDate",
+      "en" : "closure date"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Date on which the corrective action was closed."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "109"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasActionStatus",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "58",
+    "label" : {
+      "IRI-based" : "hasActionStatus",
+      "en" : "has action status"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Relates a field safety corrective action to its current status."
+    },
+    "attributes" : [ "object" ],
+    "id" : "110"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#affectsDevice",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "28",
+    "label" : {
+      "IRI-based" : "affectsDevice",
+      "en" : "affects device"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Relates an incident to the device it affects."
+    },
+    "attributes" : [ "functional", "object" ],
+    "id" : "111"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#intendedPurpose",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "35",
+    "label" : {
+      "IRI-based" : "intendedPurpose",
+      "en" : "intended purpose"
+    },
+    "domain" : "28",
+    "comment" : {
+      "en" : "Intended purpose of the device."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "112"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#deviceId",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "102",
+    "label" : {
+      "IRI-based" : "deviceId",
+      "en" : "device identifier"
+    },
+    "domain" : "28",
+    "comment" : {
+      "en" : "Unique identifier of the device."
+    },
+    "attributes" : [ "functional", "datatype" ],
+    "id" : "113"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#authorizationNumber",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "104",
+    "label" : {
+      "IRI-based" : "authorizationNumber",
+      "en" : "authorization number"
+    },
+    "domain" : "32",
+    "comment" : {
+      "en" : "Authorization number assigned to the manufacturer."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "114"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isActive",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "24",
+    "label" : {
+      "IRI-based" : "isActive",
+      "en" : "is active"
+    },
+    "domain" : "28",
+    "comment" : {
+      "en" : "Boolean value indicating whether the device is active."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "115"
+  }, {
+    "iri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isReusable",
+    "baseIri" : "http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd",
+    "range" : "25",
+    "label" : {
+      "IRI-based" : "isReusable",
+      "en" : "is reusable"
+    },
+    "domain" : "28",
+    "comment" : {
+      "en" : "Boolean value indicating whether the device is reusable."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "116"
+  } ]
+}

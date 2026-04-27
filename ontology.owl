@@ -1,0 +1,2074 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#"
+     xml:base="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:hrmd-ivd="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/actionDate -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/actionDate"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/affectsDevice -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/affectsDevice"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/affectsDeviceType -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/affectsDeviceType"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/authorizationNumber -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/authorizationNumber"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/contactEmail -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/contactEmail"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/correctiveActionTaken -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/correctiveActionTaken"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/countriesAffected -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/countriesAffected"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/detectionDate -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/detectionDate"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/deviceId -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/deviceId"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/deviceName -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/deviceName"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/devicesAffected -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/devicesAffected"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/eudamedFscaRef -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/eudamedFscaRef"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/eudamedIncidentRef -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/eudamedIncidentRef"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/eudamedSrn -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/eudamedSrn"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/eventDate -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/eventDate"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/fscaDescription -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/fscaDescription"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/fscaId -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/fscaId"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasActionStatus -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasActionStatus"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasActionType -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasActionType"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasCompetentAuthority -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasCompetentAuthority"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasCountry -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasCountry"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasDeviceType -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasDeviceType"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasIncidentType -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasIncidentType"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasManufacturer -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasManufacturer"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasPatientSex -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasPatientSex"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasProbabilityLevel -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasProbabilityLevel"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasRegulatoryFramework -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasRegulatoryFramework"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasRiskCategory -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasRiskCategory"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasRiskClass -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasRiskClass"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasRiskType -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasRiskType"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasSeverityLevel -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/hasSeverityLevel"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/imdrfCode -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/imdrfCode"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/incidentDescription -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/incidentDescription"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/incidentId -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/incidentId"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/intendedPurpose -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/intendedPurpose"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/isActive -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/isActive"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/isAssociatedWithRisk -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/isAssociatedWithRisk"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/isImplantable -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/isImplantable"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/isIvd -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/isIvd"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/isLinkedToIncident -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/isLinkedToIncident"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/isReusable -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/isReusable"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/manufacturerId -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/manufacturerId"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/manufacturerName -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/manufacturerName"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/outcome -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/outcome"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/patientAge -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/patientAge"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/reportDate -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/reportDate"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/reportedBy -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/reportedBy"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/reportedInCountry -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/reportedInCountry"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/riskDescription -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/riskDescription"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/riskId -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/riskId"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/riskName -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/riskName"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/scope -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/scope"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/udiDi -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd/udiDi"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#affectsCorrectedDevice -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#affectsCorrectedDevice">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:comment xml:lang="en">Relates a corrective action to the device affected by the linked incident.</rdfs:comment>
+        <rdfs:label xml:lang="en">affects corrected device</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#affectsDevice -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#affectsDevice">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:comment xml:lang="en">Relates an incident to the device it affects.</rdfs:comment>
+        <rdfs:label xml:lang="en">affects device</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#affectsDeviceType -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#affectsDeviceType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Risk"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DeviceType"/>
+        <rdfs:comment xml:lang="en">Relates a risk to the type of device it affects.</rdfs:comment>
+        <rdfs:label xml:lang="en">affects device type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasActionStatus -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasActionStatus">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActionStatus"/>
+        <rdfs:comment xml:lang="en">Relates a field safety corrective action to its current status.</rdfs:comment>
+        <rdfs:label xml:lang="en">has action status</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasActionType -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasActionType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActionType"/>
+        <rdfs:comment xml:lang="en">Relates a field safety corrective action to its action type.</rdfs:comment>
+        <rdfs:label xml:lang="en">has action type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasCompetentAuthority -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasCompetentAuthority">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#CompetentAuthority"/>
+        <rdfs:comment xml:lang="en">Relates a manufacturer to its competent authority.</rdfs:comment>
+        <rdfs:label xml:lang="en">has competent authority</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasCountry -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasCountry">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Country"/>
+        <rdfs:comment xml:lang="en">Relates a manufacturer to its country.</rdfs:comment>
+        <rdfs:label xml:lang="en">has country</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasDeviceType -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasDeviceType">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DeviceType"/>
+        <rdfs:comment xml:lang="en">Relates a device to its device type.</rdfs:comment>
+        <rdfs:label xml:lang="en">has device type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasIncidentType -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasIncidentType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IncidentType"/>
+        <rdfs:comment xml:lang="en">Relates an incident to its incident type.</rdfs:comment>
+        <rdfs:label xml:lang="en">has incident type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasManufacturer -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasManufacturer">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Manufacturer"/>
+        <rdfs:comment xml:lang="en">Relates a device to its manufacturer.</rdfs:comment>
+        <rdfs:label xml:lang="en">has manufacturer</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasPatientSex -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasPatientSex">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#PatientSex"/>
+        <rdfs:comment xml:lang="en">Relates an incident to the patient sex involved.</rdfs:comment>
+        <rdfs:label xml:lang="en">has patient sex</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasProbabilityLevel -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasProbabilityLevel">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Risk"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ProbabilityLevel"/>
+        <rdfs:comment xml:lang="en">Relates a risk to its probability level.</rdfs:comment>
+        <rdfs:label xml:lang="en">has probability level</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasRegulatoryFramework -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasRegulatoryFramework">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RegulatoryFramework"/>
+        <rdfs:comment xml:lang="en">Relates a device to its applicable regulatory framework.</rdfs:comment>
+        <rdfs:label xml:lang="en">has regulatory framework</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasRiskCategory -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasRiskCategory">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Risk"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RiskCategory"/>
+        <rdfs:comment xml:lang="en">Relates a risk to its category.</rdfs:comment>
+        <rdfs:label xml:lang="en">has risk category</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasRiskClass -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasRiskClass">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RiskClass"/>
+        <rdfs:comment xml:lang="en">Relates a device to its regulatory risk class.</rdfs:comment>
+        <rdfs:label xml:lang="en">has risk class</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasRiskType -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasRiskType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Risk"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RiskType"/>
+        <rdfs:comment xml:lang="en">Relates a risk to its type.</rdfs:comment>
+        <rdfs:label xml:lang="en">has risk type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasSeverityLevel -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasSeverityLevel">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Risk"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SeverityLevel"/>
+        <rdfs:comment xml:lang="en">Relates a risk to its severity level.</rdfs:comment>
+        <rdfs:label xml:lang="en">has severity level</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isAssociatedWithRisk -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isAssociatedWithRisk">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Risk"/>
+        <rdfs:comment xml:lang="en">Relates an incident to the associated risk.</rdfs:comment>
+        <rdfs:label xml:lang="en">is associated with risk</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isLinkedToIncident -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isLinkedToIncident">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:comment xml:lang="en">Relates a field safety corrective action to the incident that originated it.</rdfs:comment>
+        <rdfs:label xml:lang="en">is linked to incident</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#reportedBy -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#reportedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Manufacturer"/>
+        <rdfs:comment xml:lang="en">Relates an incident to the manufacturer that reported it.</rdfs:comment>
+        <rdfs:label xml:lang="en">reported by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#reportedInCountry -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#reportedInCountry">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Country"/>
+        <rdfs:comment xml:lang="en">Relates an incident to the country where it was reported.</rdfs:comment>
+        <rdfs:label xml:lang="en">reported in country</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#actionDate -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#actionDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment xml:lang="en">Date on which the corrective action started.</rdfs:comment>
+        <rdfs:label xml:lang="en">action date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#authorizationNumber -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#authorizationNumber">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Authorization number assigned to the manufacturer.</rdfs:comment>
+        <rdfs:label xml:lang="en">authorization number</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#closureDate -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#closureDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment xml:lang="en">Date on which the corrective action was closed.</rdfs:comment>
+        <rdfs:label xml:lang="en">closure date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#contactEmail -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#contactEmail">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Contact email address of the manufacturer.</rdfs:comment>
+        <rdfs:label xml:lang="en">contact email</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#correctiveActionTaken -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#correctiveActionTaken">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment xml:lang="en">Boolean value indicating whether a corrective action was taken.</rdfs:comment>
+        <rdfs:label xml:lang="en">corrective action taken</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#countriesAffected -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#countriesAffected">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Geographical scope affected by the corrective action.</rdfs:comment>
+        <rdfs:label xml:lang="en">countries affected</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#detectionDate -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#detectionDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment xml:lang="en">Date on which the incident was detected.</rdfs:comment>
+        <rdfs:label xml:lang="en">detection date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#deviceId -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#deviceId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Unique identifier of the device.</rdfs:comment>
+        <rdfs:label xml:lang="en">device identifier</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#deviceName -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#deviceName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Human-readable name of the device.</rdfs:comment>
+        <rdfs:label xml:lang="en">device name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#devicesAffected -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#devicesAffected">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Number or amount of devices affected by the corrective action.</rdfs:comment>
+        <rdfs:label xml:lang="en">devices affected</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#eudamedFscaRef -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#eudamedFscaRef">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Reference of the field safety corrective action in EUDAMED.</rdfs:comment>
+        <rdfs:label xml:lang="en">EUDAMED FSCA reference</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#eudamedIncidentRef -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#eudamedIncidentRef">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Reference of the incident in EUDAMED.</rdfs:comment>
+        <rdfs:label xml:lang="en">EUDAMED incident reference</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#eudamedSrn -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#eudamedSrn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Single Registration Number assigned in EUDAMED.</rdfs:comment>
+        <rdfs:label xml:lang="en">EUDAMED SRN</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#eventDate -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#eventDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment xml:lang="en">Date on which the incident event occurred.</rdfs:comment>
+        <rdfs:label xml:lang="en">event date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#fscaDescription -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#fscaDescription">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Description of the field safety corrective action.</rdfs:comment>
+        <rdfs:label xml:lang="en">FSCA description</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#fscaId -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#fscaId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Unique identifier of the field safety corrective action.</rdfs:comment>
+        <rdfs:label xml:lang="en">FSCA identifier</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#imdrfCode -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#imdrfCode">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Risk"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Code assigned to the risk according to IMDRF nomenclature.</rdfs:comment>
+        <rdfs:label xml:lang="en">IMDRF code</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#incidentDescription -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#incidentDescription">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Description of the incident.</rdfs:comment>
+        <rdfs:label xml:lang="en">incident description</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#incidentId -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#incidentId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Unique identifier of the incident.</rdfs:comment>
+        <rdfs:label xml:lang="en">incident identifier</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#intendedPurpose -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#intendedPurpose">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Intended purpose of the device.</rdfs:comment>
+        <rdfs:label xml:lang="en">intended purpose</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isActive -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isActive">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment xml:lang="en">Boolean value indicating whether the device is active.</rdfs:comment>
+        <rdfs:label xml:lang="en">is active</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isImplantable -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isImplantable">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment xml:lang="en">Boolean value indicating whether the device is implantable.</rdfs:comment>
+        <rdfs:label xml:lang="en">is implantable</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isIvd -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isIvd">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment xml:lang="en">Boolean value indicating whether the device is an in vitro diagnostic device.</rdfs:comment>
+        <rdfs:label xml:lang="en">is IVD</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isReusable -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isReusable">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment xml:lang="en">Boolean value indicating whether the device is reusable.</rdfs:comment>
+        <rdfs:label xml:lang="en">is reusable</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#manufacturerId -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#manufacturerId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Unique identifier of the manufacturer.</rdfs:comment>
+        <rdfs:label xml:lang="en">manufacturer identifier</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#manufacturerName -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#manufacturerName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Human-readable name of the manufacturer.</rdfs:comment>
+        <rdfs:label xml:lang="en">manufacturer name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#outcome -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#outcome">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Outcome or consequence of the incident.</rdfs:comment>
+        <rdfs:label xml:lang="en">outcome</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#patientAge -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#patientAge">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment xml:lang="en">Age of the patient involved in the incident.</rdfs:comment>
+        <rdfs:label xml:lang="en">patient age</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#reportDate -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#reportDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment xml:lang="en">Date on which the incident was reported.</rdfs:comment>
+        <rdfs:label xml:lang="en">report date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#riskDescription -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#riskDescription">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Risk"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Description of the risk.</rdfs:comment>
+        <rdfs:label xml:lang="en">risk description</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#riskId -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#riskId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Risk"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Unique identifier of the risk.</rdfs:comment>
+        <rdfs:label xml:lang="en">risk identifier</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#riskName -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#riskName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Risk"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Human-readable name of the risk.</rdfs:comment>
+        <rdfs:label xml:lang="en">risk name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#scope -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#scope">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Scope of the field safety corrective action.</rdfs:comment>
+        <rdfs:label xml:lang="en">scope</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#udiDi -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#udiDi">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Unique Device Identification - Device Identifier of the device.</rdfs:comment>
+        <rdfs:label xml:lang="en">UDI-DI</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActionStatus -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActionStatus">
+        <rdfs:comment xml:lang="en">A controlled status of a field safety corrective action.</rdfs:comment>
+        <rdfs:label xml:lang="en">Action Status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActionType -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActionType">
+        <rdfs:comment xml:lang="en">A controlled type of field safety corrective action.</rdfs:comment>
+        <rdfs:label xml:lang="en">Action Type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#CompetentAuthority -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#CompetentAuthority">
+        <rdfs:comment xml:lang="en">A regulatory authority supervising manufacturers.</rdfs:comment>
+        <rdfs:label xml:lang="en">Competent Authority</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Country -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Country">
+        <rdfs:comment xml:lang="en">A country associated with manufacturers or incident reports.</rdfs:comment>
+        <rdfs:label xml:lang="en">Country</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasManufacturer"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Manufacturer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A device included in the catalogue.</rdfs:comment>
+        <rdfs:label xml:lang="en">Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DeviceType -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DeviceType">
+        <rdfs:comment xml:lang="en">A category used to classify devices according to their type.</rdfs:comment>
+        <rdfs:label xml:lang="en">Device Type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction">
+        <rdfs:comment xml:lang="en">A field safety corrective action linked to a reported incident.</rdfs:comment>
+        <rdfs:label xml:lang="en">FieldSafetyCorrectiveAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#HighRiskMedicalDevice -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#HighRiskMedicalDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:comment xml:lang="en">A high-risk medical device regulated under MDR.</rdfs:comment>
+        <rdfs:label xml:lang="en">High-Risk Medical Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IVDRiskClass -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IVDRiskClass">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RiskClass"/>
+        <rdfs:comment xml:lang="en">A risk class defined under the IVDR framework.</rdfs:comment>
+        <rdfs:label xml:lang="en">IVDR Risk Class</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#InVitroDiagnosticDevice -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#InVitroDiagnosticDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+        <rdfs:comment xml:lang="en">A diagnostic device regulated under IVDR.</rdfs:comment>
+        <rdfs:label xml:lang="en">In Vitro Diagnostic Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#affectsDevice"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A reported incident associated with a device.</rdfs:comment>
+        <rdfs:label xml:lang="en">Incident</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IncidentType -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IncidentType">
+        <rdfs:comment xml:lang="en">A controlled type of incident.</rdfs:comment>
+        <rdfs:label xml:lang="en">Incident Type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MDRiskClass -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MDRiskClass">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RiskClass"/>
+        <rdfs:comment xml:lang="en">A risk class defined under the MDR framework.</rdfs:comment>
+        <rdfs:label xml:lang="en">MDR Risk Class</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Manufacturer -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Manufacturer">
+        <rdfs:comment xml:lang="en">An organisation responsible for placing a device on the market.</rdfs:comment>
+        <rdfs:label xml:lang="en">Manufacturer</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#PatientSex -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#PatientSex">
+        <rdfs:comment xml:lang="en">A controlled value representing the sex of the patient involved in an incident.</rdfs:comment>
+        <rdfs:label xml:lang="en">Patient Sex</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ProbabilityLevel -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ProbabilityLevel">
+        <rdfs:comment xml:lang="en">A controlled probability level used to classify a risk.</rdfs:comment>
+        <rdfs:label xml:lang="en">Probability Level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RegulatoryFramework -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RegulatoryFramework">
+        <rdfs:comment xml:lang="en">A regulatory framework applicable to a device.</rdfs:comment>
+        <rdfs:label xml:lang="en">Regulatory Framework</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Risk -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Risk">
+        <rdfs:comment xml:lang="en">A risk identified for a medical device or diagnostic device.</rdfs:comment>
+        <rdfs:label xml:lang="en">Risk</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RiskCategory -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RiskCategory">
+        <rdfs:comment xml:lang="en">A controlled category describing the nature of a risk.</rdfs:comment>
+        <rdfs:label xml:lang="en">Risk Category</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RiskClass -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RiskClass">
+        <rdfs:comment>A regulatory risk classification assigned to a device.</rdfs:comment>
+        <rdfs:label>Risk Class</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RiskType -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RiskType">
+        <rdfs:comment xml:lang="en">A controlled type describing a risk.</rdfs:comment>
+        <rdfs:label xml:lang="en">Risk Type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SeverityLevel -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SeverityLevel">
+        <rdfs:comment xml:lang="en">A controlled severity level used to classify a risk.</rdfs:comment>
+        <rdfs:label xml:lang="en">Severity Level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActiveDeviceType -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActiveDeviceType">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DeviceType"/>
+        <rdfs:comment xml:lang="en">Device type representing active devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">Active Device</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActiveImplantType -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActiveImplantType">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DeviceType"/>
+        <rdfs:comment xml:lang="en">Device type representing active implant devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">Active Implant</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassA -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassA">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IVDRiskClass"/>
+        <rdfs:comment xml:lang="en">IVDR risk class A.</rdfs:comment>
+        <rdfs:label xml:lang="en">Class A</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassB -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassB">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IVDRiskClass"/>
+        <rdfs:comment xml:lang="en">IVDR risk class B.</rdfs:comment>
+        <rdfs:label xml:lang="en">Class B</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassC -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassC">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IVDRiskClass"/>
+        <rdfs:comment xml:lang="en">IVDR risk class C.</rdfs:comment>
+        <rdfs:label xml:lang="en">Class C</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassD -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassD">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IVDRiskClass"/>
+        <rdfs:comment xml:lang="en">IVDR risk class D.</rdfs:comment>
+        <rdfs:label xml:lang="en">Class D</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassIII -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassIII">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MDRiskClass"/>
+        <rdfs:comment xml:lang="en">MDR risk class III.</rdfs:comment>
+        <rdfs:label xml:lang="en">Class III</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassIIa -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassIIa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MDRiskClass"/>
+        <rdfs:comment xml:lang="en">MDR risk class IIa.</rdfs:comment>
+        <rdfs:label xml:lang="en">Class IIa</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassIIb -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassIIb">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MDRiskClass"/>
+        <rdfs:comment xml:lang="en">MDR risk class IIb.</rdfs:comment>
+        <rdfs:label xml:lang="en">Class IIb</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Closed -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Closed">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActionStatus"/>
+        <rdfs:comment xml:lang="en">Status indicating that the corrective action has been closed.</rdfs:comment>
+        <rdfs:label xml:lang="en">Closed</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Critical -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Critical">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SeverityLevel"/>
+        <rdfs:comment xml:lang="en">Critical severity level.</rdfs:comment>
+        <rdfs:label xml:lang="en">Critical</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DEV-001 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DEV-001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#HighRiskMedicalDevice"/>
+        <hrmd-ivd:deviceId>DEV-001</hrmd-ivd:deviceId>
+        <hrmd-ivd:deviceName>HeartMate 3 LVAD</hrmd-ivd:deviceName>
+        <hrmd-ivd:hasDeviceType rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ImplantableActiveDeviceType"/>
+        <hrmd-ivd:hasManufacturer rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MAN-001"/>
+        <hrmd-ivd:hasRegulatoryFramework rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MDR"/>
+        <hrmd-ivd:hasRiskClass rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ClassIII"/>
+        <hrmd-ivd:intendedPurpose>Ventricular assist device for end-stage heart failure</hrmd-ivd:intendedPurpose>
+        <hrmd-ivd:isActive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</hrmd-ivd:isActive>
+        <hrmd-ivd:isImplantable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</hrmd-ivd:isImplantable>
+        <hrmd-ivd:isIvd rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</hrmd-ivd:isIvd>
+        <hrmd-ivd:isReusable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</hrmd-ivd:isReusable>
+        <hrmd-ivd:udiDi>(01)00380740009095</hrmd-ivd:udiDi>
+        <rdfs:comment xml:lang="en">Device instance taken from the CSV dataset.</rdfs:comment>
+        <rdfs:label xml:lang="en">HeartMate 3 LVAD</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FSCA-001 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FSCA-001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#FieldSafetyCorrectiveAction"/>
+        <hrmd-ivd:actionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-01</hrmd-ivd:actionDate>
+        <hrmd-ivd:countriesAffected>EU-wide</hrmd-ivd:countriesAffected>
+        <hrmd-ivd:devicesAffected>850</hrmd-ivd:devicesAffected>
+        <hrmd-ivd:eudamedFscaRef>EU-FSCA-2024-000001</hrmd-ivd:eudamedFscaRef>
+        <hrmd-ivd:fscaDescription>Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3.</hrmd-ivd:fscaDescription>
+        <hrmd-ivd:fscaId>FSCA-001</hrmd-ivd:fscaId>
+        <hrmd-ivd:hasActionStatus rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Open"/>
+        <hrmd-ivd:hasActionType rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SafetyAlert"/>
+        <hrmd-ivd:isLinkedToIncident rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#INC-001"/>
+        <hrmd-ivd:scope>All HeartMate 3 LVAD units implanted since 2020</hrmd-ivd:scope>
+        <rdfs:comment xml:lang="en">Field safety corrective action instance linked to INC-001.</rdfs:comment>
+        <rdfs:label xml:lang="en">FSCA-001</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Female -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Female">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#PatientSex"/>
+        <rdfs:comment xml:lang="en">Female patient sex value.</rdfs:comment>
+        <rdfs:label xml:lang="en">Female</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Germany -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Germany">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Country"/>
+        <owl:sameAs rdf:resource="https://dbpedia.org/resource/Germany"/>
+        <rdfs:comment xml:lang="en">Country instance representing Germany.</rdfs:comment>
+        <rdfs:label xml:lang="en">Germany</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://dbpedia.org/resource/Germany -->
+
+
+    <rdf:Description rdf:about="https://dbpedia.org/resource/Germany"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#High -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#High">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ProbabilityLevel"/>
+        <rdfs:comment xml:lang="en">High probability level.</rdfs:comment>
+        <rdfs:label xml:lang="en">High</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#INC-001 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#INC-001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+        <hrmd-ivd:affectsDevice rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DEV-001"/>
+        <hrmd-ivd:correctiveActionTaken rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</hrmd-ivd:correctiveActionTaken>
+        <hrmd-ivd:detectionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-10</hrmd-ivd:detectionDate>
+        <hrmd-ivd:eudamedIncidentRef>EU-INC-2024-000001</hrmd-ivd:eudamedIncidentRef>
+        <hrmd-ivd:eventDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-08</hrmd-ivd:eventDate>
+        <hrmd-ivd:hasIncidentType rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SeriousIncident"/>
+        <hrmd-ivd:hasPatientSex rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Male"/>
+        <hrmd-ivd:incidentDescription>Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography.</hrmd-ivd:incidentDescription>
+        <hrmd-ivd:incidentId>INC-001</hrmd-ivd:incidentId>
+        <hrmd-ivd:isAssociatedWithRisk rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RSK-003"/>
+        <hrmd-ivd:outcome>Serious patient injury - embolic stroke</hrmd-ivd:outcome>
+        <hrmd-ivd:patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">58</hrmd-ivd:patientAge>
+        <hrmd-ivd:reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-15</hrmd-ivd:reportDate>
+        <hrmd-ivd:reportedBy rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MAN-001"/>
+        <hrmd-ivd:reportedInCountry rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Germany"/>
+        <rdfs:comment xml:lang="en">Incident instance linked to DEV-001 and RSK-003.</rdfs:comment>
+        <rdfs:label xml:lang="en">Incident INC-001</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IVDR -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IVDR">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RegulatoryFramework"/>
+        <rdfs:comment xml:lang="en">In Vitro Diagnostic Regulation framework.</rdfs:comment>
+        <rdfs:label xml:lang="en">IVDR</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ImplantableActiveDeviceType -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ImplantableActiveDeviceType">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DeviceType"/>
+        <rdfs:comment xml:lang="en">Device type representing implantable active devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">Implantable Active Device</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ImplantableDeviceType -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ImplantableDeviceType">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DeviceType"/>
+        <rdfs:comment xml:lang="en">Device type representing implantable devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">Implantable Device</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#InSituCorrection -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#InSituCorrection">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActionType"/>
+        <rdfs:comment xml:lang="en">Action type representing an in-situ correction.</rdfs:comment>
+        <rdfs:label xml:lang="en">In Situ Correction</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#InVitroDiagnosticDeviceType -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#InVitroDiagnosticDeviceType">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DeviceType"/>
+        <rdfs:comment xml:lang="en">Device type representing in vitro diagnostic devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">In Vitro Diagnostic Device Type</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Ireland -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Ireland">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Country"/>
+        <owl:sameAs rdf:resource="https://dbpedia.org/resource/Ireland"/>
+        <rdfs:comment xml:lang="en">Country instance representing Ireland.</rdfs:comment>
+        <rdfs:label xml:lang="en">Ireland</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://dbpedia.org/resource/Ireland -->
+
+
+    <rdf:Description rdf:about="https://dbpedia.org/resource/Ireland"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Low -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Low">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ProbabilityLevel"/>
+        <rdfs:comment xml:lang="en">Low probability level.</rdfs:comment>
+        <rdfs:label xml:lang="en">Low</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MAN-001 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MAN-001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Manufacturer"/>
+        <owl:sameAs rdf:resource="https://dbpedia.org/resource/Medtronic"/>
+        <hrmd-ivd:authorizationNumber>IE/2017/001234</hrmd-ivd:authorizationNumber>
+        <hrmd-ivd:contactEmail>regulatory@medtronic.com</hrmd-ivd:contactEmail>
+        <hrmd-ivd:eudamedSrn>SRN-IE-MED-0001</hrmd-ivd:eudamedSrn>
+        <hrmd-ivd:hasCompetentAuthority rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#HPRA"/>
+        <hrmd-ivd:hasCountry rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Ireland"/>
+        <hrmd-ivd:manufacturerId>MAN-001</hrmd-ivd:manufacturerId>
+        <hrmd-ivd:manufacturerName>Medtronic plc</hrmd-ivd:manufacturerName>
+        <rdfs:comment xml:lang="en">Manufacturer instance taken from the CSV dataset.</rdfs:comment>
+        <rdfs:label xml:lang="en">Medtronic plc</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://dbpedia.org/resource/Medtronic -->
+
+
+    <rdf:Description rdf:about="https://dbpedia.org/resource/Medtronic"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MDR -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MDR">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RegulatoryFramework"/>
+        <rdfs:comment xml:lang="en">Medical Device Regulation framework.</rdfs:comment>
+        <rdfs:label xml:lang="en">MDR</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Male -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Male">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#PatientSex"/>
+        <rdfs:comment xml:lang="en">Male patient sex value.</rdfs:comment>
+        <rdfs:label xml:lang="en">Male</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Medium -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Medium">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ProbabilityLevel"/>
+        <rdfs:comment xml:lang="en">Medium probability level.</rdfs:comment>
+        <rdfs:label xml:lang="en">Medium</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Moderate -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Moderate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SeverityLevel"/>
+        <rdfs:comment xml:lang="en">Moderate severity level.</rdfs:comment>
+        <rdfs:label xml:lang="en">Moderate</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#NearMissIncident -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#NearMissIncident">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IncidentType"/>
+        <rdfs:comment xml:lang="en">Incident type representing a near-miss incident.</rdfs:comment>
+        <rdfs:label xml:lang="en">Near Miss Incident</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Open -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Open">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActionStatus"/>
+        <rdfs:comment xml:lang="en">Status indicating that the corrective action is still open.</rdfs:comment>
+        <rdfs:label xml:lang="en">Open</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RSK-003 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#RSK-003">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Risk"/>
+        <hrmd-ivd:affectsDeviceType rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ImplantableActiveDeviceType"/>
+        <hrmd-ivd:hasProbabilityLevel rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Low"/>
+        <hrmd-ivd:hasRiskCategory rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#PatientHarm"/>
+        <hrmd-ivd:hasRiskType rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#InjuryRisk"/>
+        <hrmd-ivd:hasSeverityLevel rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Critical"/>
+        <hrmd-ivd:imdrfCode>A0201</hrmd-ivd:imdrfCode>
+        <hrmd-ivd:riskDescription>Thrombus formation on device surface causing embolic events</hrmd-ivd:riskDescription>
+        <hrmd-ivd:riskId>RSK-003</hrmd-ivd:riskId>
+        <hrmd-ivd:riskName>Thrombosis - device-related</hrmd-ivd:riskName>
+        <rdfs:comment xml:lang="en">Risk instance taken from the CSV dataset.</rdfs:comment>
+        <rdfs:label xml:lang="en">Thrombosis - device-related</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Recall -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Recall">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActionType"/>
+        <rdfs:comment xml:lang="en">Action type representing a recall.</rdfs:comment>
+        <rdfs:label xml:lang="en">Recall</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SafetyAlert -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SafetyAlert">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActionType"/>
+        <rdfs:comment xml:lang="en">Action type representing a safety alert.</rdfs:comment>
+        <rdfs:label xml:lang="en">Safety Alert</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SelfTestDeviceType -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SelfTestDeviceType">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DeviceType"/>
+        <rdfs:comment xml:lang="en">Device type representing self-test devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">Self-Test Device</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Serious -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Serious">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SeverityLevel"/>
+        <rdfs:comment xml:lang="en">Serious severity level.</rdfs:comment>
+        <rdfs:label xml:lang="en">Serious</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SeriousIncident -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SeriousIncident">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IncidentType"/>
+        <rdfs:comment xml:lang="en">Incident type representing a serious incident.</rdfs:comment>
+        <rdfs:label xml:lang="en">Serious Incident</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SingleUseDeviceType -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SingleUseDeviceType">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#DeviceType"/>
+        <rdfs:comment xml:lang="en">Device type representing single-use devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">Single-Use Device</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#UserNotice -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#UserNotice">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#ActionType"/>
+        <rdfs:comment xml:lang="en">Action type representing a user notice.</rdfs:comment>
+        <rdfs:label xml:lang="en">User Notice</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://dbpedia.org/resource/Germany -->
+
+
+    <owl:NamedIndividual rdf:about="https://dbpedia.org/resource/Germany">
+        <rdfs:comment>External DBpedia resource representing Germany.</rdfs:comment>
+        <rdfs:label xml:lang="en">Germany (DBpedia)</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://dbpedia.org/resource/Ireland -->
+
+
+    <owl:NamedIndividual rdf:about="https://dbpedia.org/resource/Ireland">
+        <rdfs:comment xml:lang="en">External DBpedia resource representing Ireland.</rdfs:comment>
+        <rdfs:label xml:lang="en">Ireland (DBpedia)</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://dbpedia.org/resource/Medtronic -->
+
+
+    <owl:NamedIndividual rdf:about="https://dbpedia.org/resource/Medtronic">
+        <rdfs:comment xml:lang="en">External DBpedia resource representing Medtronic.</rdfs:comment>
+        <rdfs:label xml:lang="en">Medtronic (DBpedia)</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <rdf:Description rdf:about="urn:swrl:var#d">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#i">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#r">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasRegulatoryFramework"/>
+                                <swrl:argument1 rdf:resource="urn:swrl:var#d"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#MDR"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#HighRiskMedicalDevice"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Incident"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#i"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#isAssociatedWithRisk"/>
+                                <swrl:argument1 rdf:resource="urn:swrl:var#i"/>
+                                <swrl:argument2 rdf:resource="urn:swrl:var#r"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasSeverityLevel"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl:var#r"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Critical"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasIncidentType"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#i"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#SeriousIncident"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#Device"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#hasRegulatoryFramework"/>
+                                <swrl:argument1 rdf:resource="urn:swrl:var#d"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#IVDR"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/pablo/ontologies/2026/3/hrmd-ivd#InVitroDiagnosticDevice"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/ -->
+
+
